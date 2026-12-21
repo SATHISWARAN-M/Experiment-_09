@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="registration-card">
+    <div class="header">
+      <img src="https://cdn-icons-png.flaticon.com/512/2952/2952282.png" alt="Event logo" class="logo" />
+      <h1>Event Registration</h1>
+      <p>Join us for the upcoming tech conference and network with industry leaders.</p>
+    </div>
+
+    <form class="registration-form" action="#" method="POST">
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900" required />
+      </div>
+
+      <div class="form-group">
+        <label for="event">Select Event</label>
+        <select id="event" name="event" required>
+          <option value="">-- Choose an event --</option>
+          <option value="tech-conference">Tech Conference 2027</option>
+          <option value="webinar">Webinar on UI/UX Design</option>
+          <option value="workshop">Frontend Development Workshop</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="checkbox-label">
+          <input type="checkbox" name="terms" required />
+          I agree to the terms and conditions
+        </label>
+      </div>
+
+      <button type="submit" class="btn-submit">Register Now</button>
+    </form>
+
+    <div class="footer">
+      <p>Already have an account? <a href="#">Log in</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
