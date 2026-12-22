@@ -35,9 +35,11 @@ Select the specific frame while generating code using the Anima plugin.
 
 CODE:
 
-index.html - Event registration form built from the Figma design (frames, column grid, auto layout, buttons, inputs).
-'''
-###Home page
+### index.html - Event registration form built from the Figma design (frames, column grid, auto layout, buttons, inputs).
+
+
+### Home page
+```
 <div style="width: 392px; height: 816px; position: relative; background: linear-gradient(180deg, #B8E8FC 0%, #F5FCFF 47%, #FFF1E5 65%, #FFCEA1 100%); overflow: hidden; border-radius: 30px; outline: 1px rgba(27, 40, 64, 0.14) solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: center; display: inline-flex">
   <div style="width: 392px; height: 816px; left: 0px; top: 0px; position: absolute; overflow: hidden">
     <div style="width: 219px; height: 256px; left: 0px; top: 0px; position: absolute; opacity: 0.38; background: #8ED9F4"></div>
@@ -92,10 +94,14 @@ index.html - Event registration form built from the Figma design (frames, column
     <div style="text-align: center; color: #A6E9F8; font-size: 12px; font-family: Inter; font-weight: 800; line-height: 18px; letter-spacing: 2px; word-wrap: break-word">“BORN TO WIN”</div>
   </div>
 </div>
-'''
-style.css - Figma-inspired styling: white card frame, rounded corners (24px), drop shadow, linear-gradient background, Inter/Segoe UI typography, primary color #6366f1, focused input states, hover/active button states, responsive layout.
-'''
-###Home page
+```
+
+### style.css - Figma-inspired styling: white card frame, rounded corners (24px), drop shadow, linear-gradient background, Inter/Segoe UI typography, primary color #6366f1, focused input states, hover/active button states, responsive layout.
+
+
+
+### Home page
+```
 import React from "react";
 import styled from "styled-components";
 
@@ -586,11 +592,12 @@ export const Component01SportsDayWelcome = () => {
     </Styled01SportsDaywelcome>
   );
 };
+```
+### script.js - Form submission handler with success feedback.
 
-script.js - Form submission handler with success feedback.
+### home page
+```
 
-'''
-###home page
 <div style={{width: 392, height: 816, position: 'relative', background: 'linear-gradient(180deg, #BEE6FC 0%, #EAF7FF 44%, #D3EFFC 67%, #FED7B9 100%)', overflow: 'hidden', borderRadius: 30, outline: '1px rgba(27, 40, 64, 0.14) solid', outlineOffset: '-1px', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
   <div style={{width: 392, height: 816, left: 0, top: 0, position: 'absolute', overflow: 'hidden'}}>
     <div style={{width: 72, height: 73, left: -15, top: 140, position: 'absolute', opacity: 0.77, outline: '7px #AE2A65 solid', outlineOffset: '-3.50px'}} />
@@ -638,8 +645,17 @@ script.js - Form submission handler with success feedback.
     </div>
   </div>
 </div>
-'''
+```
 OUTPUT:
+      
+<img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/d1a60a74-492c-40bb-b2ea-66f33a5eea19" />
+<img width="1913" height="1075" alt="image" src="https://github.com/user-attachments/assets/6beabee6-81e8-4b84-a7ab-7345b33010bd" />
+<img width="1912" height="1065" alt="image" src="https://github.com/user-attachments/assets/7e569ca7-0d62-4af6-9fbf-2bbaf39072da" />
+<img width="1911" height="1070" alt="image" src="https://github.com/user-attachments/assets/dbd046b2-c05a-4956-8c11-527f34323beb" />
+
+
+
+### LINK--->
 
 https://www.figma.com/proto/jAujYcXIBvfQZ1s3dyN5Ip/sports?node-id=4-14&t=ypU7tRskRw93tmmD-0&scaling=contain&content-scaling=responsive&page-id=0%3A1&starting-point-node-id=4%3A14
 
