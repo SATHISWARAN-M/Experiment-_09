@@ -586,7 +586,7 @@ export const Component01SportsDayWelcome = () => {
     </Styled01SportsDaywelcome>
   );
 };
-'''
+
 script.js - Form submission handler with success feedback.
 
 '''
